@@ -4,6 +4,8 @@
 
 **Final submission: 19 December 2026** (demo, viva, report and GitHub link).
 
+**Team 14 progress** — M2 model training and laptop evaluation are complete. See [M2 handoff](M2_HANDOFF.md) for the models, scores and checksums. [Implementation plan](Team14_Doorbell_Implementation_Plan.md) tracks the remaining board and hub work.
+
 > **This project is all four of your assignments, put together into one working system.**
 > All semester you built a smart doorbell one part at a time. Now you assemble the parts and
 > show that the whole doorbell works: it notices a visitor, understands what they want,

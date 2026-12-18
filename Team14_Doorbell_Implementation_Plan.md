@@ -55,6 +55,8 @@ python play_scene.py --paced-usb --team 14 --port $port --seconds 60 --tag paced
 
 ## M2 · Produce both team models — remote teammate
 
+**Completed on 18 December 2026.** The executed notebook, both QAT8 archives, held-out scores, checksums and Day 1 findings are recorded in [M2_HANDOFF.md](M2_HANDOFF.md). The steps below describe the M2 procedure. M3 board deployment and benchmarking are still pending.
+
 1. Set `TEAM = 14` in `project_models.ipynb`. Transfer `quantise_tensor`, `calibrate`, `quantise`, `int_forward` and `fake_quant` from `Team14_Assignment3-4/doorbell_gesture.ipynb`. Run the five checks before training.
 2. Train the word model on Team 14 audio features (49 × 13 MFCCs = 637 inputs) and the gesture model on motion windows (600 inputs). Use the provided data splits. Use the earlier PTQ/QAT results to choose a quantised configuration for each. Record method, bit width, class order and held-out accuracy separately for each model.
 3. Execute the notebook **through Day 1 only**. Its last cell generates and evaluates Day 2. Leave that cell until the configurations are frozen in M5.
