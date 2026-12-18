@@ -1,0 +1,9 @@
+[submodule "edge_ai_assignment2"]
+	path = edge_ai_assignment2
+	url = https://github.com/vaibhavmalkari0/Team14_Assignment2.git
+[submodule "Team14_Assignment1"]
+	path = Team14_Assignment1
+	url = https://github.com/17vaiii/Team14_Assignment1.git
+[submodule "Team14_Assignment3-4"]
+	path = Team14_Assignment3-4
+	url = https://github.com/17vaiii/Team14_Assignment3-4.git

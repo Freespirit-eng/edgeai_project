@@ -1,0 +1,150 @@
+{
+ "team": 14,
+ "day": 1,
+ "tag": "paced_5s",
+ "note": "",
+ "source": "board",
+ "valid": true,
+ "problems": [],
+ "hub_problems": [],
+ "created": "2026-12-18T17:11:38",
+ "kit": "2026-12-02",
+ "scene": {
+  "file": "scene_14.npz",
+  "sha256_12": "a38e41bbd881"
+ },
+ "info": {
+  "word_model": "demo",
+  "word_type": "int8",
+  "word_bits": 8,
+  "word_bytes": 43416,
+  "word_place": "flash",
+  "word_kernel": "c",
+  "gesture_model": "demo",
+  "gesture_type": "int8",
+  "gesture_bits": 8,
+  "gesture_bytes": 41048,
+  "gesture_place": "flash",
+  "gesture_kernel": "c",
+  "espnn": "yes",
+  "cpu_mhz": 240,
+  "sram_free": 324784,
+  "sram_largest": 262132,
+  "psram_size": 8388608,
+  "psram_free": 8115756,
+  "word_hop": 10,
+  "word_thr": "0.800",
+  "word_need": 2,
+  "word_cool": "1.00",
+  "gest_hop": 10,
+  "gest_thr": "0.800",
+  "gest_need": 2,
+  "gest_cool": "2.00",
+  "awake": "6.00"
+ },
+ "settings": "SETTINGS word_hop=10 word_thr=0.800 word_need=2 word_cool=1.00 gest_hop=10 gest_thr=0.800 gest_need=2 gest_cool=2.00 awake=6.00",
+ "speed": 1.0,
+ "seconds": 5.0,
+ "events": [
+  {
+   "t": 1.19,
+   "kind": "word",
+   "label": "stop",
+   "conf": 1.0,
+   "model_us": 4326,
+   "seq": 0,
+   "wall": 1.437
+  },
+  {
+   "t": 2.19,
+   "kind": "word",
+   "label": "stop",
+   "conf": 1.0,
+   "model_us": 4324,
+   "seq": 1,
+   "wall": 2.626
+  },
+  {
+   "t": 2.2,
+   "kind": "gesture",
+   "label": "wave",
+   "conf": 0.991,
+   "model_us": 4366,
+   "seq": 2,
+   "wall": 2.629
+  },
+  {
+   "t": 3.19,
+   "kind": "word",
+   "label": "stop",
+   "conf": 1.0,
+   "model_us": 4325,
+   "seq": 3,
+   "wall": 3.808
+  },
+  {
+   "t": 4.19,
+   "kind": "word",
+   "label": "stop",
+   "conf": 1.0,
+   "model_us": 4320,
+   "seq": 4,
+   "wall": 4.993
+  }
+ ],
+ "actions": [
+  {
+   "t": 2.2,
+   "action": "visitor",
+   "cause": "gesture:wave",
+   "seq": 0,
+   "wall": 2.63
+  },
+  {
+   "t": 3.19,
+   "action": "cancel",
+   "cause": "word:stop",
+   "seq": 1,
+   "wall": 3.808
+  }
+ ],
+ "hub_replies": [],
+ "summary": {
+  "why": "end",
+  "audio_samples": 80000,
+  "imu_samples": 250,
+  "frames_ok": 501,
+  "bad_crc": 0,
+  "bad_len": 0,
+  "missing_frames": 0,
+  "feat_frames": 249,
+  "feat_avg_us": 1776,
+  "feat_max_us": 1964,
+  "feat_total_us": 442349,
+  "word_runs": 21,
+  "word_avg_us": 4324,
+  "word_max_us": 4374,
+  "word_total_us": 90810,
+  "gest_runs": 16,
+  "gest_avg_us": 4343,
+  "gest_max_us": 4368,
+  "gest_total_us": 69498,
+  "detect_total_us": 58,
+  "detect_max_us": 6,
+  "send_total_us": 236,
+  "busy_total_us": 1184918,
+  "events": 5,
+  "actions": 2,
+  "bytes_in": 169513,
+  "bytes_out": 175,
+  "wall_ms": 5942
+ },
+ "laptop": {
+  "bytes_sent": 169500,
+  "paced_usb": true,
+  "wall_s": 5.94,
+  "late_max_s": 0.939,
+  "frames_dropped_from_board": 0,
+  "resyncs": 0
+ }
+}
