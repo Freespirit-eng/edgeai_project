@@ -26,6 +26,10 @@
 
 **Kit edit limits.** Manual edits are permitted in `project_models.ipynb`, `doorbell_system/door_logic.h`, `hub/reply.py`, `play_scene.py` and `doorbell_twin.py` as specified in the brief. Use the supplied exporter to generate model headers. The M1 fix is confined to `play_scene.py`; the original board sketch and serial helper were restored before the successful runs.
 
+### Day 1 decision and Day 2 freeze
+
+Both 300-second hardware runs used scene hash `a38e41bbd881`, Team 14 QAT8 models, SRAM and SIMD. Use `run_14_baseline.json` (gest_need=2) and `run_14_gest_need3_retry.json` (gest_need=3). Each action received a battery-backed hub reply. Action recall rose from 35/38 to 37/38 and false wakes fell from two to zero. Mean action delay rose from 0.529 s to 0.678 s. Freeze gest_need=3 as final and gest_need=2 as baseline before generating Day 2. Retain all other Day 1 settings for both comparisons. M3 deployment and the Day 1 hardware comparison are verified.
+
 ## Who does what in parallel
 
 | When | Srijan · with the board | Remote teammate · laptop only | Handoff that unlocks the next stage |
