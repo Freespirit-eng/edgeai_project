@@ -15,15 +15,16 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 6 0 R >>
 endobj
 6 0 obj
-<< /Length 3315 >>
+<< /Length 3412 >>
 stream
 BT /F2 10 Tf 0.05 0.32 0.34 rg 1 0 0 1 48 786 Tm (AI255TBD  /  EDGE AI                                     TEAM 14  /  COURSE PROJECT) Tj ET
 0.78 0.83 0.84 RG 0.6 w 48 773 m 546 773 l S
 BT /F2 23 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 731 Tm (The Complete Smart Doorbell) Tj ET
 0.78 0.83 0.84 RG 0.6 w 48 56 m 546 56 l S
-BT /F1 9 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 39 Tm (The Complete Smart Doorbell   |   Srijan Kumar G S   |   December 2026) Tj ET
+BT /F1 9 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 39 Tm (The Complete Smart Doorbell   |   Team 14 - Saura   |   December 2026) Tj ET
 BT /F1 9 Tf 0.10 0.16 0.21 rg 1 0 0 1 521 39 Tm (1) Tj ET
-BT /F1 11 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 697 Tm (Srijan Kumar G S   |   Team 14   |   Submission: 19 December 2026) Tj ET
+BT /F1 11 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 697 Tm (Team 14 - Saura   |   Submission: 19 December 2026) Tj ET
+BT /F1 11 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 681 Tm (Srijan Kumar G S, Sumadhwa J, Vaibhav M and Sai Karthik) Tj ET
 BT /F2 14 Tf 0.02 0.33 0.33 rg 1 0 0 1 48 668 Tm (Objective) Tj ET
 BT /F1 11 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 645 Tm (Run word and gesture recognition together on one ESP32-S3, turn detections into visitor) Tj ET
 BT /F1 11 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 629 Tm (actions, and return a local owner reply with a battery-life estimate. The test input is a) Tj ET
@@ -58,13 +59,13 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 8 0 R >>
 endobj
 8 0 obj
-<< /Length 3642 >>
+<< /Length 3641 >>
 stream
 BT /F2 10 Tf 0.05 0.32 0.34 rg 1 0 0 1 48 786 Tm (AI255TBD  /  EDGE AI                                     TEAM 14  /  COURSE PROJECT) Tj ET
 0.78 0.83 0.84 RG 0.6 w 48 773 m 546 773 l S
 BT /F2 23 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 731 Tm (From samples to owner replies) Tj ET
 0.78 0.83 0.84 RG 0.6 w 48 56 m 546 56 l S
-BT /F1 9 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 39 Tm (The Complete Smart Doorbell   |   Srijan Kumar G S   |   December 2026) Tj ET
+BT /F1 9 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 39 Tm (The Complete Smart Doorbell   |   Team 14 - Saura   |   December 2026) Tj ET
 BT /F1 9 Tf 0.10 0.16 0.21 rg 1 0 0 1 521 39 Tm (2) Tj ET
 BT /F2 14 Tf 0.02 0.33 0.33 rg 1 0 0 1 48 693 Tm (Signal processing and inference) Tj ET
 BT /F1 11 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 670 Tm (Every 20 ms of stream time the laptop supplies 320 signed 16-bit sound samples and one six-) Tj ET
@@ -101,13 +102,13 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 10 0 R >>
 endobj
 10 0 obj
-<< /Length 4817 >>
+<< /Length 4816 >>
 stream
 BT /F2 10 Tf 0.05 0.32 0.34 rg 1 0 0 1 48 786 Tm (AI255TBD  /  EDGE AI                                     TEAM 14  /  COURSE PROJECT) Tj ET
 0.78 0.83 0.84 RG 0.6 w 48 773 m 546 773 l S
 BT /F2 23 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 731 Tm (Quantisation and deployment) Tj ET
 0.78 0.83 0.84 RG 0.6 w 48 56 m 546 56 l S
-BT /F1 9 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 39 Tm (The Complete Smart Doorbell   |   Srijan Kumar G S   |   December 2026) Tj ET
+BT /F1 9 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 39 Tm (The Complete Smart Doorbell   |   Team 14 - Saura   |   December 2026) Tj ET
 BT /F1 9 Tf 0.10 0.16 0.21 rg 1 0 0 1 521 39 Tm (3) Tj ET
 BT /F2 14 Tf 0.02 0.33 0.33 rg 1 0 0 1 48 693 Tm (Model selection) Tj ET
 BT /F1 11 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 670 Tm (The Assignment 3/4 quantiser supplied tensor quantisation, calibration, integer forward) Tj ET
@@ -166,13 +167,13 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 12 0 R >>
 endobj
 12 0 obj
-<< /Length 5368 >>
+<< /Length 5367 >>
 stream
 BT /F2 10 Tf 0.05 0.32 0.34 rg 1 0 0 1 48 786 Tm (AI255TBD  /  EDGE AI                                     TEAM 14  /  COURSE PROJECT) Tj ET
 0.78 0.83 0.84 RG 0.6 w 48 773 m 546 773 l S
 BT /F2 23 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 731 Tm (Runtime cost on the ESP32-S3) Tj ET
 0.78 0.83 0.84 RG 0.6 w 48 56 m 546 56 l S
-BT /F1 9 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 39 Tm (The Complete Smart Doorbell   |   Srijan Kumar G S   |   December 2026) Tj ET
+BT /F1 9 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 39 Tm (The Complete Smart Doorbell   |   Team 14 - Saura   |   December 2026) Tj ET
 BT /F1 9 Tf 0.10 0.16 0.21 rg 1 0 0 1 521 39 Tm (4) Tj ET
 BT /F1 11 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 697 Tm (Final Day 2 run. Mean times and percentages below use the board timers; rates and CPU) Tj ET
 BT /F1 11 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 681 Tm (shares use 300 seconds of stream time. The timing of serial framing and buffers is the) Tj ET
@@ -238,13 +239,13 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 14 0 R >>
 endobj
 14 0 obj
-<< /Length 3590 >>
+<< /Length 3589 >>
 stream
 BT /F2 10 Tf 0.05 0.32 0.34 rg 1 0 0 1 48 786 Tm (AI255TBD  /  EDGE AI                                     TEAM 14  /  COURSE PROJECT) Tj ET
 0.78 0.83 0.84 RG 0.6 w 48 773 m 546 773 l S
 BT /F2 23 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 731 Tm (Bytes, energy and battery life) Tj ET
 0.78 0.83 0.84 RG 0.6 w 48 56 m 546 56 l S
-BT /F1 9 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 39 Tm (The Complete Smart Doorbell   |   Srijan Kumar G S   |   December 2026) Tj ET
+BT /F1 9 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 39 Tm (The Complete Smart Doorbell   |   Team 14 - Saura   |   December 2026) Tj ET
 BT /F1 9 Tf 0.10 0.16 0.21 rg 1 0 0 1 521 39 Tm (5) Tj ET
 BT /F2 14 Tf 0.02 0.33 0.33 rg 1 0 0 1 48 693 Tm (Link traffic) Tj ET
 BT /F1 11 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 670 Tm (The final Day 2 input contained 4,800,000 sound samples and 15,000 motion samples. Raw) Tj ET
@@ -276,13 +277,13 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 16 0 R >>
 endobj
 16 0 obj
-<< /Length 5670 >>
+<< /Length 5669 >>
 stream
 BT /F2 10 Tf 0.05 0.32 0.34 rg 1 0 0 1 48 786 Tm (AI255TBD  /  EDGE AI                                     TEAM 14  /  COURSE PROJECT) Tj ET
 0.78 0.83 0.84 RG 0.6 w 48 773 m 546 773 l S
 BT /F2 23 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 731 Tm (Two-day evaluation) Tj ET
 0.78 0.83 0.84 RG 0.6 w 48 56 m 546 56 l S
-BT /F1 9 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 39 Tm (The Complete Smart Doorbell   |   Srijan Kumar G S   |   December 2026) Tj ET
+BT /F1 9 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 39 Tm (The Complete Smart Doorbell   |   Team 14 - Saura   |   December 2026) Tj ET
 BT /F1 9 Tf 0.10 0.16 0.21 rg 1 0 0 1 521 39 Tm (6) Tj ET
 BT /F1 11 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 697 Tm (Day 1 was used for selection. Before generating Day 2, the baseline was fixed at) Tj ET
 BT /F1 11 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 681 Tm (gest_need=2 and the final at gest_need=3. All four runs used identical team models,) Tj ET
@@ -355,13 +356,13 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 18 0 R >>
 endobj
 18 0 obj
-<< /Length 3927 >>
+<< /Length 3926 >>
 stream
 BT /F2 10 Tf 0.05 0.32 0.34 rg 1 0 0 1 48 786 Tm (AI255TBD  /  EDGE AI                                     TEAM 14  /  COURSE PROJECT) Tj ET
 0.78 0.83 0.84 RG 0.6 w 48 773 m 546 773 l S
 BT /F2 23 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 731 Tm (Errors and responsible use) Tj ET
 0.78 0.83 0.84 RG 0.6 w 48 56 m 546 56 l S
-BT /F1 9 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 39 Tm (The Complete Smart Doorbell   |   Srijan Kumar G S   |   December 2026) Tj ET
+BT /F1 9 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 39 Tm (The Complete Smart Doorbell   |   Team 14 - Saura   |   December 2026) Tj ET
 BT /F1 9 Tf 0.10 0.16 0.21 rg 1 0 0 1 521 39 Tm (7) Tj ET
 BT /F2 14 Tf 0.02 0.33 0.33 rg 1 0 0 1 48 693 Tm (Three observed failures on final Day 2) Tj ET
 BT /F1 11 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 670 Tm (31.599 s: the wave was missed. The subsequent shake was detected at 36.400 s, but the) Tj ET
@@ -396,47 +397,137 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 20 0 R >>
 endobj
 20 0 obj
-<< /Length 4337 >>
+<< /Length 10069 >>
 stream
 BT /F2 10 Tf 0.05 0.32 0.34 rg 1 0 0 1 48 786 Tm (AI255TBD  /  EDGE AI                                     TEAM 14  /  COURSE PROJECT) Tj ET
 0.78 0.83 0.84 RG 0.6 w 48 773 m 546 773 l S
 BT /F2 23 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 731 Tm (Evidence and contributions) Tj ET
 0.78 0.83 0.84 RG 0.6 w 48 56 m 546 56 l S
-BT /F1 9 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 39 Tm (The Complete Smart Doorbell   |   Srijan Kumar G S   |   December 2026) Tj ET
+BT /F1 9 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 39 Tm (The Complete Smart Doorbell   |   Team 14 - Saura   |   December 2026) Tj ET
 BT /F1 9 Tf 0.10 0.16 0.21 rg 1 0 0 1 521 39 Tm (8) Tj ET
-BT /F2 14 Tf 0.02 0.33 0.33 rg 1 0 0 1 48 693 Tm (Reproducible evidence) Tj ET
-BT /F1 11 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 670 Tm (Board benchmarks are in board_check.json. The evaluated sketch uses the exported) Tj ET
-BT /F1 11 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 654 Tm (model_word.npz and model_gesture.npz. To replay either frozen configuration, use Team 14,) Tj ET
-BT /F1 11 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 638 Tm (the appropriate day, paced USB, SRAM for both models, SIMD kernels and gest_need equal to 2) Tj ET
-BT /F1 11 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 622 Tm (or 3. The player configures and verifies these on the connection used to stream.) Tj ET
-BT /F2 10 Tf 0.10 0.16 0.21 rg 1 0 0 1 52 597 Tm (Day 1 baseline) Tj ET
-BT /F1 10 Tf 0.10 0.16 0.21 rg 1 0 0 1 171 597 Tm (run_14_baseline.json) Tj ET
-BT /F2 10 Tf 0.10 0.16 0.21 rg 1 0 0 1 52 578 Tm (Day 1 final) Tj ET
-BT /F1 10 Tf 0.10 0.16 0.21 rg 1 0 0 1 171 578 Tm (run_14_gest_need3_retry.json) Tj ET
-BT /F2 10 Tf 0.10 0.16 0.21 rg 1 0 0 1 52 559 Tm (Day 2 baseline) Tj ET
-BT /F1 10 Tf 0.10 0.16 0.21 rg 1 0 0 1 171 559 Tm (run_14_day2_baseline.json) Tj ET
-BT /F2 10 Tf 0.10 0.16 0.21 rg 1 0 0 1 52 540 Tm (Day 2 final) Tj ET
-BT /F1 10 Tf 0.10 0.16 0.21 rg 1 0 0 1 171 540 Tm (run_14_day2_final_retry.json) Tj ET
-BT /F1 11 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 513 Tm (All four files report valid runs, matched sample counts and one hub reply per action.) Tj ET
-BT /F1 11 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 497 Tm (Earlier invalid runs were retained for troubleshooting and excluded from scores. Day 2) Tj ET
-BT /F1 11 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 481 Tm (final used the successful retry. The hub ran locally on port 8000 and called the Assignment) Tj ET
-BT /F1 11 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 465 Tm (1 service on port 8001.) Tj ET
-BT /F2 14 Tf 0.02 0.33 0.33 rg 1 0 0 1 48 436 Tm (Contribution and AI-use record) Tj ET
-BT /F1 11 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 413 Tm (Srijan Kumar G S carried out the final system integration and board evaluation using the) Tj ET
-BT /F1 11 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 397 Tm (semester assignment assets. This attribution applies to the final project integration; the) Tj ET
-BT /F1 11 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 381 Tm (assignment repositories retain the history of the earlier team work.) Tj ET
-BT /F1 11 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 356 Tm (ChatGPT/Codex was used to interpret the brief, plan the missions, troubleshoot USB) Tj ET
-BT /F1 11 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 340 Tm (playback, compare model placement and kernels, inspect the saved run files and draft this) Tj ET
-BT /F1 11 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 324 Tm (report. An initial suggestion edited restricted files; those changes were reverted.) Tj ET
-BT /F1 11 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 308 Tm (Separate serial commands also failed to preserve placement on reconnect. The allowed) Tj ET
-BT /F1 11 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 292 Tm (playback script was extended to configure and verify both models on one connection.) Tj ET
-BT /F2 14 Tf 0.02 0.33 0.33 rg 1 0 0 1 48 263 Tm (Sources) Tj ET
-BT /F1 11 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 240 Tm (Course materials: Edge_AI_Course_Project_Brief.pdf, project_models.ipynb, M2_HANDOFF.md,) Tj ET
-BT /F1 11 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 224 Tm (score_scene.py and Team 14 run JSONs. Model and memory accounting uses the deployed mlp.h,) Tj ET
-BT /F1 11 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 208 Tm (features.h and doorbell_system.ino.) Tj ET
-BT /F1 11 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 183 Tm (Espressif Systems, ESP32-S3 Series Datasheet, v2.0, Table 5-8, Current Consumption in) Tj ET
-BT /F1 11 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 167 Tm (Modem-sleep Mode, p. 66. Manufacturer document:) Tj ET
-BT /F1 11 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 151 Tm (www.espressif.com/sites/default/files/documentation/esp32-s3_datasheet_en.pdf) Tj ET
+
+BT /F2 17 Tf 0.04 0.40 0.40 rg 1 0 0 1 48 695 Tm (LLM log) Tj ET
+
+0.04 0.40 0.40 rg 0.76 0.83 0.83 RG 0.5 w 48 664.2 122 17.8 re B
+BT /F2 9 Tf 1 1 1 rg 1 0 0 1 53 671.0 Tm (What we asked) Tj ET
+0.04 0.40 0.40 rg 0.76 0.83 0.83 RG 0.5 w 170 664.2 165 17.8 re B
+BT /F2 9 Tf 1 1 1 rg 1 0 0 1 175 671.0 Tm (What it said) Tj ET
+0.04 0.40 0.40 rg 0.76 0.83 0.83 RG 0.5 w 335 664.2 211 17.8 re B
+BT /F2 9 Tf 1 1 1 rg 1 0 0 1 340 671.0 Tm (Where it was wrong or limited) Tj ET
+1 1 1 rg 0.76 0.83 0.83 RG 0.5 w 48 624.8 122 39.4 re B
+BT /F1 9 Tf 0.09 0.14 0.16 rg 1 0 0 1 53 653.2 Tm (Why did playback stop at) Tj ET
+BT /F1 9 Tf 0.09 0.14 0.16 rg 1 0 0 1 53 642.4 Tm (30 seconds?) Tj ET
+1 1 1 rg 0.76 0.83 0.83 RG 0.5 w 170 624.8 165 39.4 re B
+BT /F1 9 Tf 0.09 0.14 0.16 rg 1 0 0 1 175 653.2 Tm (Allow quiet intervals. Wait for the) Tj ET
+BT /F1 9 Tf 0.09 0.14 0.16 rg 1 0 0 1 175 642.4 Tm (final summary after sending the) Tj ET
+BT /F1 9 Tf 0.09 0.14 0.16 rg 1 0 0 1 175 631.6 Tm (stream.) Tj ET
+1 1 1 rg 0.76 0.83 0.83 RG 0.5 w 335 624.8 211 39.4 re B
+BT /F1 9 Tf 0.09 0.14 0.16 rg 1 0 0 1 340 653.2 Tm (The next run reached 60 seconds but accepted) Tj ET
+BT /F1 9 Tf 0.09 0.14 0.16 rg 1 0 0 1 340 642.4 Tm (no audio. Fixing the timeout exposed a) Tj ET
+BT /F1 9 Tf 0.09 0.14 0.16 rg 1 0 0 1 340 631.6 Tm (separate receive problem.) Tj ET
+0.92 0.96 0.95 rg 0.76 0.83 0.83 RG 0.5 w 48 585.4 122 39.4 re B
+BT /F1 9 Tf 0.09 0.14 0.16 rg 1 0 0 1 53 613.8 Tm (How do we get audio) Tj ET
+BT /F1 9 Tf 0.09 0.14 0.16 rg 1 0 0 1 53 603.0 Tm (through USB reliably?) Tj ET
+0.92 0.96 0.95 rg 0.76 0.83 0.83 RG 0.5 w 170 585.4 165 39.4 re B
+BT /F1 9 Tf 0.09 0.14 0.16 rg 1 0 0 1 175 613.8 Tm (Send each audio and motion pair in) Tj ET
+BT /F1 9 Tf 0.09 0.14 0.16 rg 1 0 0 1 175 603.0 Tm (smaller, paced writes.) Tj ET
+0.92 0.96 0.95 rg 0.76 0.83 0.83 RG 0.5 w 335 585.4 211 39.4 re B
+BT /F1 9 Tf 0.09 0.14 0.16 rg 1 0 0 1 340 613.8 Tm (The minute passed all CRC and sample checks,) Tj ET
+BT /F1 9 Tf 0.09 0.14 0.16 rg 1 0 0 1 340 603.0 Tm (but playback took 71.07 seconds. We recorded) Tj ET
+BT /F1 9 Tf 0.09 0.14 0.16 rg 1 0 0 1 340 592.2 Tm (the lag.) Tj ET
+1 1 1 rg 0.76 0.83 0.83 RG 0.5 w 48 546.0 122 39.4 re B
+BT /F1 9 Tf 0.09 0.14 0.16 rg 1 0 0 1 53 574.4 Tm (Why did the Python export) Tj ET
+BT /F1 9 Tf 0.09 0.14 0.16 rg 1 0 0 1 53 563.6 Tm (command fail?) Tj ET
+1 1 1 rg 0.76 0.83 0.83 RG 0.5 w 170 546.0 165 39.4 re B
+BT /F1 9 Tf 0.09 0.14 0.16 rg 1 0 0 1 175 574.4 Tm (Use the installed Python 3.12) Tj ET
+BT /F1 9 Tf 0.09 0.14 0.16 rg 1 0 0 1 175 563.6 Tm (executable directly and install) Tj ET
+BT /F1 9 Tf 0.09 0.14 0.16 rg 1 0 0 1 175 552.8 Tm (NumPy for it.) Tj ET
+1 1 1 rg 0.76 0.83 0.83 RG 0.5 w 335 546.0 211 39.4 re B
+BT /F1 9 Tf 0.09 0.14 0.16 rg 1 0 0 1 340 574.4 Tm (The suggested py launcher was missing. The) Tj ET
+BT /F1 9 Tf 0.09 0.14 0.16 rg 1 0 0 1 340 563.6 Tm (active 3.11 environment did not provide NumPy) Tj ET
+BT /F1 9 Tf 0.09 0.14 0.16 rg 1 0 0 1 340 552.8 Tm (to 3.12.) Tj ET
+0.92 0.96 0.95 rg 0.76 0.83 0.83 RG 0.5 w 48 506.6 122 39.4 re B
+BT /F1 9 Tf 0.09 0.14 0.16 rg 1 0 0 1 53 535.0 Tm (Why did INFO still show a) Tj ET
+BT /F1 9 Tf 0.09 0.14 0.16 rg 1 0 0 1 53 524.2 Tm (demo gesture model?) Tj ET
+0.92 0.96 0.95 rg 0.76 0.83 0.83 RG 0.5 w 170 506.6 165 39.4 re B
+BT /F1 9 Tf 0.09 0.14 0.16 rg 1 0 0 1 175 535.0 Tm (Compare the model names in the) Tj ET
+BT /F1 9 Tf 0.09 0.14 0.16 rg 1 0 0 1 175 524.2 Tm (generated headers with the live) Tj ET
+BT /F1 9 Tf 0.09 0.14 0.16 rg 1 0 0 1 175 513.4 Tm (INFO output.) Tj ET
+0.92 0.96 0.95 rg 0.76 0.83 0.83 RG 0.5 w 335 506.6 211 39.4 re B
+BT /F1 9 Tf 0.09 0.14 0.16 rg 1 0 0 1 340 535.0 Tm (Both headers said qat8. Only after uploading) Tj ET
+BT /F1 9 Tf 0.09 0.14 0.16 rg 1 0 0 1 340 524.2 Tm (the sketch again did the board report both) Tj ET
+BT /F1 9 Tf 0.09 0.14 0.16 rg 1 0 0 1 340 513.4 Tm (team models.) Tj ET
+1 1 1 rg 0.76 0.83 0.83 RG 0.5 w 48 467.2 122 39.4 re B
+BT /F1 9 Tf 0.09 0.14 0.16 rg 1 0 0 1 53 495.6 Tm (Why did SRAM and SIMD) Tj ET
+BT /F1 9 Tf 0.09 0.14 0.16 rg 1 0 0 1 53 484.8 Tm (settings disappear?) Tj ET
+1 1 1 rg 0.76 0.83 0.83 RG 0.5 w 170 467.2 165 39.4 re B
+BT /F1 9 Tf 0.09 0.14 0.16 rg 1 0 0 1 175 495.6 Tm (Apply both placements and kernels,) Tj ET
+BT /F1 9 Tf 0.09 0.14 0.16 rg 1 0 0 1 175 484.8 Tm (then verify them with INFO.) Tj ET
+1 1 1 rg 0.76 0.83 0.83 RG 0.5 w 335 467.2 211 39.4 re B
+BT /F1 9 Tf 0.09 0.14 0.16 rg 1 0 0 1 340 495.6 Tm (Separate commands returned OK but the next) Tj ET
+BT /F1 9 Tf 0.09 0.14 0.16 rg 1 0 0 1 340 484.8 Tm (connection showed flash and C. We configured) Tj ET
+BT /F1 9 Tf 0.09 0.14 0.16 rg 1 0 0 1 340 474.0 Tm (and streamed on one connection.) Tj ET
+0.92 0.96 0.95 rg 0.76 0.83 0.83 RG 0.5 w 48 427.8 122 39.4 re B
+BT /F1 9 Tf 0.09 0.14 0.16 rg 1 0 0 1 53 456.2 Tm (Did three gesture) Tj ET
+BT /F1 9 Tf 0.09 0.14 0.16 rg 1 0 0 1 53 445.4 Tm (confirmations help?) Tj ET
+0.92 0.96 0.95 rg 0.76 0.83 0.83 RG 0.5 w 170 427.8 165 39.4 re B
+BT /F1 9 Tf 0.09 0.14 0.16 rg 1 0 0 1 175 456.2 Tm (Compare false wakes, missed) Tj ET
+BT /F1 9 Tf 0.09 0.14 0.16 rg 1 0 0 1 175 445.4 Tm (visitors and delay on the same) Tj ET
+BT /F1 9 Tf 0.09 0.14 0.16 rg 1 0 0 1 175 434.6 Tm (scene.) Tj ET
+0.92 0.96 0.95 rg 0.76 0.83 0.83 RG 0.5 w 335 427.8 211 39.4 re B
+BT /F1 9 Tf 0.09 0.14 0.16 rg 1 0 0 1 340 456.2 Tm (On Day 2, false wakes fell from five to one,) Tj ET
+BT /F1 9 Tf 0.09 0.14 0.16 rg 1 0 0 1 340 445.4 Tm (but two more real visitors were missed.) Tj ET
+1 1 1 rg 0.76 0.83 0.83 RG 0.5 w 48 388.4 122 39.4 re B
+BT /F1 9 Tf 0.09 0.14 0.16 rg 1 0 0 1 53 416.8 Tm (Could the first Day 2) Tj ET
+BT /F1 9 Tf 0.09 0.14 0.16 rg 1 0 0 1 53 406.0 Tm (final run be scored?) Tj ET
+1 1 1 rg 0.76 0.83 0.83 RG 0.5 w 170 388.4 165 39.4 re B
+BT /F1 9 Tf 0.09 0.14 0.16 rg 1 0 0 1 175 416.8 Tm (Check sample counts and CRC even) Tj ET
+BT /F1 9 Tf 0.09 0.14 0.16 rg 1 0 0 1 175 406.0 Tm (when the board reaches the end.) Tj ET
+1 1 1 rg 0.76 0.83 0.83 RG 0.5 w 335 388.4 211 39.4 re B
+BT /F1 9 Tf 0.09 0.14 0.16 rg 1 0 0 1 340 416.8 Tm (One rejected frame cost 320 audio samples. We) Tj ET
+BT /F1 9 Tf 0.09 0.14 0.16 rg 1 0 0 1 340 406.0 Tm (repeated only the final run with the frozen) Tj ET
+BT /F1 9 Tf 0.09 0.14 0.16 rg 1 0 0 1 340 395.2 Tm (settings.) Tj ET
+0.92 0.96 0.95 rg 0.76 0.83 0.83 RG 0.5 w 48 349.0 122 39.4 re B
+BT /F1 9 Tf 0.09 0.14 0.16 rg 1 0 0 1 53 377.4 Tm (Why did a held message) Tj ET
+BT /F1 9 Tf 0.09 0.14 0.16 rg 1 0 0 1 53 366.6 Tm (say the visitor rang?) Tj ET
+0.92 0.96 0.95 rg 0.76 0.83 0.83 RG 0.5 w 170 349.0 165 39.4 re B
+BT /F1 9 Tf 0.09 0.14 0.16 rg 1 0 0 1 175 377.4 Tm (Use the action label when choosing) Tj ET
+BT /F1 9 Tf 0.09 0.14 0.16 rg 1 0 0 1 175 366.6 Tm (the held-notification text.) Tj ET
+0.92 0.96 0.95 rg 0.76 0.83 0.83 RG 0.5 w 335 349.0 211 39.4 re B
+BT /F1 9 Tf 0.09 0.14 0.16 rg 1 0 0 1 340 377.4 Tm (The hold rule worked. Separate ring and) Tj ET
+BT /F1 9 Tf 0.09 0.14 0.16 rg 1 0 0 1 340 366.6 Tm (message tests verified the revised wording) Tj ET
+BT /F1 9 Tf 0.09 0.14 0.16 rg 1 0 0 1 340 355.8 Tm (after evaluation.) Tj ET
+q 1 0 0 0.9 0 -109.20 cm
+BT /F2 17 Tf 0.04 0.40 0.40 rg 1 0 0 1 48 488 Tm (Who did what) Tj ET
+0.04 0.40 0.40 rg 0.76 0.83 0.83 RG 0.5 w 48 446 145 27 re B
+BT /F2 9.5 Tf 1 1 1 rg 1 0 0 1 54 458 Tm (Member) Tj ET
+0.04 0.40 0.40 rg 0.76 0.83 0.83 RG 0.5 w 193 446 353 27 re B
+BT /F2 9.5 Tf 1 1 1 rg 1 0 0 1 199 458 Tm (Semester assignment responsibilities) Tj ET
+1 1 1 rg 0.76 0.83 0.83 RG 0.5 w 48 419 145 27 re B
+BT /F1 9.5 Tf 0.09 0.14 0.16 rg 1 0 0 1 54 431 Tm (Sai Karthik RVK) Tj ET
+1 1 1 rg 0.76 0.83 0.83 RG 0.5 w 193 419 353 27 re B
+BT /F1 9.5 Tf 0.09 0.14 0.16 rg 1 0 0 1 199 431 Tm (Gesture analysis and training the floating-point baseline.) Tj ET
+0.92 0.96 0.95 rg 0.76 0.83 0.83 RG 0.5 w 48 379 145 40 re B
+BT /F1 9.5 Tf 0.09 0.14 0.16 rg 1 0 0 1 54 404 Tm (Sumadhwa J) Tj ET
+0.92 0.96 0.95 rg 0.76 0.83 0.83 RG 0.5 w 193 379 353 40 re B
+BT /F1 9.5 Tf 0.09 0.14 0.16 rg 1 0 0 1 199 404 Tm (Quantiser implementation and comparison of post-training) Tj ET
+BT /F1 9.5 Tf 0.09 0.14 0.16 rg 1 0 0 1 199 391 Tm (quantisation at different weight precisions.) Tj ET
+1 1 1 rg 0.76 0.83 0.83 RG 0.5 w 48 339 145 40 re B
+BT /F1 9.5 Tf 0.09 0.14 0.16 rg 1 0 0 1 54 364 Tm (Vaibhav Malkari) Tj ET
+1 1 1 rg 0.76 0.83 0.83 RG 0.5 w 193 339 353 40 re B
+BT /F1 9.5 Tf 0.09 0.14 0.16 rg 1 0 0 1 199 364 Tm (Quantisation-aware training, ESP32-S3 deployment and) Tj ET
+BT /F1 9.5 Tf 0.09 0.14 0.16 rg 1 0 0 1 199 351 Tm (verification.) Tj ET
+0.92 0.96 0.95 rg 0.76 0.83 0.83 RG 0.5 w 48 312 145 27 re B
+BT /F1 9.5 Tf 0.09 0.14 0.16 rg 1 0 0 1 54 324 Tm (Srijan Kumar G S) Tj ET
+0.92 0.96 0.95 rg 0.76 0.83 0.83 RG 0.5 w 193 312 353 27 re B
+BT /F1 9.5 Tf 0.09 0.14 0.16 rg 1 0 0 1 199 324 Tm (Hardware benchmarks, model comparisons and report figures.) Tj ET
+BT /F1 10 Tf 0.09 0.14 0.16 rg 1 0 0 1 48 291 Tm (All four members contributed equally to final system integration \(25% each\).) Tj ET
+BT /F2 13 Tf 0.04 0.40 0.40 rg 1 0 0 1 48 261 Tm (Evidence and sources) Tj ET
+BT /F1 9.5 Tf 0.09 0.14 0.16 rg 1 0 0 1 48 242 Tm (Board benchmarks: board_check.json. Valid baseline and final runs:) Tj ET
+BT /F1 9.5 Tf 0.09 0.14 0.16 rg 1 0 0 1 48 228 Tm (Day 1: run_14_baseline.json and run_14_gest_need3_retry.json.) Tj ET
+BT /F1 9.5 Tf 0.09 0.14 0.16 rg 1 0 0 1 48 214 Tm (Day 2: run_14_day2_baseline.json and run_14_day2_final_retry.json.) Tj ET
+BT /F1 9.5 Tf 0.09 0.14 0.16 rg 1 0 0 1 48 200 Tm (Energy reference: Espressif Systems, ESP32-S3 Series Datasheet v2.0, Table 5-8, p. 66.) Tj ET
+Q
 endstream
 endobj
 xref
@@ -448,22 +539,22 @@ xref
 0000000232 00000 n 
 0000000307 00000 n 
 0000000443 00000 n 
-0000003810 00000 n 
-0000003946 00000 n 
-0000007640 00000 n 
-0000007777 00000 n 
-0000012647 00000 n 
-0000012785 00000 n 
-0000018206 00000 n 
-0000018344 00000 n 
-0000021987 00000 n 
-0000022125 00000 n 
-0000027848 00000 n 
-0000027986 00000 n 
-0000031966 00000 n 
-0000032104 00000 n 
+0000003907 00000 n 
+0000004043 00000 n 
+0000007736 00000 n 
+0000007873 00000 n 
+0000012742 00000 n 
+0000012880 00000 n 
+0000018300 00000 n 
+0000018438 00000 n 
+0000022080 00000 n 
+0000022218 00000 n 
+0000027940 00000 n 
+0000028078 00000 n 
+0000032057 00000 n 
+0000032195 00000 n 
 trailer
 << /Size 21 /Root 1 0 R >>
 startxref
-36494
+42318
 %%EOF
