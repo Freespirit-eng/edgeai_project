@@ -7,8 +7,8 @@
 | Mission | Status | Next action or evidence |
 |---|---|---|
 | M1 · Board and USB stream | **Complete** | Both the 5-second check and the 60-second Team 14 Day 1 demo passed using the original sketch and paced USB playback. |
-| M2 · Team models | Awaiting handoff | Remote teammate trains and exports both models. Neither final NPZ is present in the project root. Send the executed notebook and hashes with the models. |
-| M3 · Deploy and benchmark | Waiting for M2 | Srijan exports both headers, uploads the combined sketch, then benchmarks both models on the board. |
+| M2 · Team models | **Complete** | Both QAT8 archives and the executed Day 1 notebook are in the root. See [M2 handoff](M2_HANDOFF.md) for hashes, scores and export checks. |
+| M3 · Deploy and benchmark | Ready for handoff | Srijan exports both headers, uploads the combined sketch, then benchmarks both models on the board. |
 | M4 · Battery server and hub | Ready to start in parallel | Srijan can test the local A1 prediction now. The remote teammate can test the replies separately. A live hub run with a real battery prediction is still pending. |
 | M5–M6 · Improve and evaluate | Pending | Capture a five-minute baseline with Team 14 models. Tune on Day 1, freeze, then compare baseline and final on both days. |
 | M7–M8 · Report and demo | Pending | Use final-system measurements for the report and rehearse the unseen-day command. |
@@ -54,6 +54,8 @@ python play_scene.py --paced-usb --team 14 --port $port --seconds 60 --tag paced
 **Done when:** INFO identifies both demo models and reports memory/kernel support, and streaming completes. Keep the run as a domain-shift example. If there is no board response, check the selected port, data cable, CPU board selection, CDC setting and competing serial programs.
 
 ## M2 · Produce both team models — remote teammate
+
+**Completed on 18 December 2026.** The executed notebook, both QAT8 archives, held-out scores, checksums and Day 1 findings are recorded in [M2_HANDOFF.md](M2_HANDOFF.md). The steps below describe the M2 procedure. M3 board deployment and benchmarking are still pending.
 
 1. Set `TEAM = 14` in `project_models.ipynb`. Transfer `quantise_tensor`, `calibrate`, `quantise`, `int_forward` and `fake_quant` from `Team14_Assignment3-4/doorbell_gesture.ipynb`. Run the five checks before training.
 2. Train the word model on Team 14 audio features (49 × 13 MFCCs = 637 inputs) and the gesture model on motion windows (600 inputs). Use the provided data splits. Use the earlier PTQ/QAT results to choose a quantised configuration for each. Record method, bit width, class order and held-out accuracy separately for each model.
