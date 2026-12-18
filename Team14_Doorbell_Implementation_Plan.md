@@ -7,8 +7,8 @@
 | Mission | Status | Next action or evidence |
 |---|---|---|
 | M1 · Board and USB stream | **Complete** | Both the 5-second check and the 60-second Team 14 Day 1 demo passed using the original sketch and paced USB playback. |
-| M2 · Team models | Awaiting handoff | Remote teammate trains and exports both models. Neither final NPZ is present in the project root. Send the executed notebook and hashes with the models. |
-| M3 · Deploy and benchmark | Waiting for M2 | Srijan exports both headers, uploads the combined sketch, then benchmarks both models on the board. |
+| M2 · Team models | **Complete** | Both QAT8 archives and the executed Day 1 notebook are in the root. See [M2 handoff](M2_HANDOFF.md) for hashes, scores and export checks. |
+| M3 · Deploy and benchmark | Ready for handoff | Srijan exports both headers, uploads the combined sketch, then benchmarks both models on the board. |
 | M4 · Battery server and hub | Ready to start in parallel | Srijan can test the local A1 prediction now. The remote teammate can test the replies separately. A live hub run with a real battery prediction is still pending. |
 | M5–M6 · Improve and evaluate | Pending | Capture a five-minute baseline with Team 14 models. Tune on Day 1, freeze, then compare baseline and final on both days. |
 | M7–M8 · Report and demo | Pending | Use final-system measurements for the report and rehearse the unseen-day command. |
