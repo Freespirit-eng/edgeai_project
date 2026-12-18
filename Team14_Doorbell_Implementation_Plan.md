@@ -2,7 +2,29 @@
 
 **Submission: 19 December 2026.** Deliver one offline ESP32-S3 demonstration, an individual viva, an approximately eight-page PDF report and a GitHub link. This is a work plan. All measured values must come from the team’s runs.
 
-**First move today:** Srijan uploads the starter sketch and checks the USB stream. At the same time, the remote teammate starts the Team 14 model notebook. The teammate should send the two trained models as soon as they pass export checks, before spending time tuning or writing the report.
+## Current progress · 18 December 2026
+
+| Mission | Status | Next action or evidence |
+|---|---|---|
+| M1 · Board and USB stream | **Complete** | Both the 5-second check and the 60-second Team 14 Day 1 demo passed using the original sketch and paced USB playback. |
+| M2 · Team models | Awaiting handoff | Remote teammate trains and exports both models. Neither final NPZ is present in the project root. Send the executed notebook and hashes with the models. |
+| M3 · Deploy and benchmark | Waiting for M2 | Srijan exports both headers, uploads the combined sketch, then benchmarks both models on the board. |
+| M4 · Battery server and hub | Ready to start in parallel | Srijan can test the local A1 prediction now. The remote teammate can test the replies separately. A live hub run with a real battery prediction is still pending. |
+| M5–M6 · Improve and evaluate | Pending | Capture a five-minute baseline with Team 14 models. Tune on Day 1, freeze, then compare baseline and final on both days. |
+| M7–M8 · Report and demo | Pending | Use final-system measurements for the report and rehearse the unseen-day command. |
+
+**M1 evidence.** [Five-second check](run_14_paced_5s.json) and [60-second demo](run_14_paced_60s.json). The minute-long run reached the end with 960,000 audio samples, 3,000 motion samples and 6,001 accepted frames. CRC errors, invalid lengths and missing frames were all zero. The ESP32 ran the demo int8 models from flash using the C kernel.
+
+| Observation from the 60-second demo | Result |
+|---|---|
+| Stream duration and laptop timing | 60 s of input took 71.07 s of wall time. Maximum lag was 11.07 s. |
+| Link traffic and processing | 2,034,013 bytes in, 1,794 bytes out as reported by the board. Board busy time was 14.86 s, or 24.76% of stream duration. |
+| Demo recognition | Gestures 3/3 correct. Words 1/4 matched, with 58 false detections. Actions 3/6 matched, with three false cancellations. |
+| Example for the viva | A knock woke the doorbell at 49.00 s. A false stop detection cancelled the interaction at 49.79 s. |
+
+**Working setup.** The laptop player spaces USB writes with `--paced-usb` and waits for the final summary through quiet intervals. Keep this flag on board playback commands and record wall-time lag for each final run. The earlier invalid JSONs document debugging. Only valid runs count toward evaluation.
+
+**Kit edit limits.** Manual edits are permitted in `project_models.ipynb`, `doorbell_system/door_logic.h`, `hub/reply.py`, `play_scene.py` and `doorbell_twin.py` as specified in the brief. Use the supplied exporter to generate model headers. The M1 fix is confined to `play_scene.py`; the original board sketch and serial helper were restored before the successful runs.
 
 ## Who does what in parallel
 
@@ -26,7 +48,7 @@ python board_link.py ports
 $port = Read-Host "ESP32-S3 COM port"
 python board_link.py --port $port info
 python door_scene.py --team 14 --day 1
-python play_scene.py --team 14 --port $port --seconds 60 --tag demo
+python play_scene.py --paced-usb --team 14 --port $port --seconds 60 --tag paced_60s
 ```
 
 **Done when:** INFO identifies both demo models and reports memory/kernel support, and streaming completes. Keep the run as a domain-shift example. If there is no board response, check the selected port, data cable, CPU board selection, CDC setting and competing serial programs.
@@ -105,15 +127,15 @@ Use the same hub version and battery model for every run. Use full five-minute s
 
 ```powershell
 $hub = "http://127.0.0.1:8000"
-python play_scene.py --team 14 --day 1 --port $port --hub $hub --tag baseline --set gest_need=2
-python play_scene.py --team 14 --day 1 --port $port --hub $hub --tag final --set gest_need=3
+python play_scene.py --paced-usb --team 14 --day 1 --port $port --hub $hub --tag baseline --set gest_need=2
+python play_scene.py --paced-usb --team 14 --day 1 --port $port --hub $hub --tag final --set gest_need=3
 # After freeze only
 python door_scene.py --team 14 --day 2
-python play_scene.py --team 14 --day 2 --port $port --hub $hub --tag baseline --set gest_need=2
-python play_scene.py --team 14 --day 2 --port $port --hub $hub --tag final --set gest_need=3
+python play_scene.py --paced-usb --team 14 --day 2 --port $port --hub $hub --tag baseline --set gest_need=2
+python play_scene.py --paced-usb --team 14 --day 2 --port $port --hub $hub --tag final --set gest_need=3
 ```
 
-The remote teammate also runs both frozen configurations on Day 2 in the twin and saves the completed notebook outputs. For each scored board run verify `valid=true`, a full scene, real A1 replies, correct models/settings and matching scene hashes within each day’s pair. Share the four JSONs and the console timing summaries. An interrupted or corrupt run needs a hardware retry. For repeated failures, use `python board_check.py --port $port --team 14 --stress 2` after preserving the original benchmark file. Reserve **at least 20 minutes of streaming alone** for the four scored runs, plus time for uploads, setup and retries.
+The remote teammate also runs both frozen configurations on Day 2 in the twin and saves the completed notebook outputs. For each scored board run verify `valid=true`, a full scene, real A1 replies, correct models/settings and matching scene hashes within each day’s pair. Share the four JSONs and the console timing summaries. An interrupted or corrupt run needs a hardware retry. For repeated failures, start with a five-second paced USB check, then repeat full-day paced runs. The supplied board_check stress command does not pass the pacing flag. Reserve **at least 20 minutes of streaming alone** for the four scored runs, plus time for uploads, setup and retries.
 
 ## M7 · Turn the evidence into the report — both
 
@@ -136,7 +158,7 @@ The remote teammate also runs both frozen configurations on Day 2 in the twin an
 $day = Read-Host "Instructor's day number"
 python door_scene.py --team 14 --day $day
 # Assumes final detection settings are compiled and the measured placement/kernel choices are active.
-python play_scene.py --team 14 --day $day --port $port --hub http://127.0.0.1:8000 --tag demo
+python play_scene.py --paced-usb --team 14 --day $day --port $port --hub http://127.0.0.1:8000 --tag demo
 ```
 
 **Viva practice:** each member should explain one complete visitor interaction, why each model uses its selected precision and memory, one measured bottleneck, a mistake that affected the owner, and why clip accuracy can differ from live action recall.
