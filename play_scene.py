@@ -67,6 +67,8 @@ def main():
     ap.add_argument("--speed", type=float, default=1.0, help="1 = real time (use 1 for anything you report)")
     ap.add_argument("--quiet", action="store_true")
     ap.add_argument("--paced-usb", action="store_true", help="space 64-byte writes within each playback tick")
+    ap.add_argument("--place", choices=("flash", "sram", "psram"), help="place both models before streaming")
+    ap.add_argument("--kernel", choices=("c", "ansi", "simd"), help="select the inference kernel for both models")
     a = ap.parse_args()
 
     name = scene_name(a.team, a.day)
@@ -84,10 +86,23 @@ def main():
         truth["actions"] = [e for e in truth["actions"] if e["t"] <= truth["seconds"] - 0.5]
 
     b = Board(a.port)
+    expected = {}
+    for setting, value in (("place", a.place), ("kernel", a.kernel)):
+        if value is None:
+            continue
+        for model in ("word", "gesture"):
+            command = f"{setting.upper()} {model} {value}"
+            reply = b.cmd(command)
+            if not reply.startswith("OK "):
+                sys.exit(f"{command} failed: {reply}")
+            expected[f"{model}_{setting}"] = value
     if a.set:
         r = b.cmd("SET " + " ".join(a.set))
         if not r.startswith("OK"): sys.exit(r)
     info = b.info()
+    for key, value in expected.items():
+        if info.get(key) != value:
+            sys.exit(f"Board reports {key}={info.get(key)}, expected {value}; stopping before playback.")
     settings = b.cmd("GET")
     print(f"word model {info['word_model']} ({info['word_type']}, {info['word_place']}, {info['word_kernel']}) | "
           f"gesture model {info['gesture_model']} ({info['gesture_type']}, {info['gesture_place']}, {info['gesture_kernel']})")
@@ -174,7 +189,7 @@ def main():
     sent_bytes = 0; late_max = 0.0
     t0 = time.perf_counter()
     for k in range(ticks):
-        if reader_done.is_set() and not summary: break              # the reader failed: stop sending
+        if reader_done.is_set(): break  # the board ended the stream or the reader failed
         pa = frame("A", 2 * k, audio[k * AUDIO_PER_TICK:(k + 1) * AUDIO_PER_TICK].astype("<i2").tobytes())
         pm = frame("M", 2 * k + 1, imu[k].astype("<i2").tobytes())
         try:
@@ -190,7 +205,8 @@ def main():
         if lag < 0: time.sleep(-lag)
         else: late_max = max(late_max, lag)
     try:
-        b.s.write(frame("E", 2 * ticks))
+        if not reader_done.is_set():
+            b.s.write(frame("E", 2 * ticks))
     except Exception as ex:
         problems.append(f"could not send the end-of-stream frame: {ex}")
     finally:

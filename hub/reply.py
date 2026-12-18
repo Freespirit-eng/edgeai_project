@@ -27,7 +27,6 @@ TEMPLATES = {
     "urgent": "A visitor says it is URGENT. Please come to the door now.",
     "dnd_on": "Do not disturb is ON: rings and messages are held, urgent visitors still get through.",
     "dnd_off": "Do not disturb is OFF.",
-    "held": "A visitor rang, but do not disturb is on: held for later.",
 }
 
 PROMPT = ("You are a smart doorbell talking to the owner of the house. Write ONE short, friendly sentence "
@@ -51,6 +50,8 @@ def make_reply(action, cause, days_left, visitors, key=None):
                 return text, f"language model {LM}", round((time.perf_counter() - t0) * 1000, 1)
         except Exception:
             _lm_down_until = time.monotonic() + BACKOFF_S
-    text = TEMPLATES.get(key or action, f"Event: {action}.")
+    text = TEMPLATES.get(action if key == "held" else key or action, f"Event: {action}.")
+    if key == "held":
+        text += " Notification held while do not disturb is on."
     text += f" Battery: {battery}." + (" Please charge it soon." if days_left is not None and days_left < 14 else "")
     return text, "template", round((time.perf_counter() - t0) * 1000, 1)

@@ -1,0 +1,469 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Count 8 /Kids [5 0 R 7 0 R 9 0 R 11 0 R 13 0 R 15 0 R 17 0 R 19 0 R] >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 6 0 R >>
+endobj
+6 0 obj
+<< /Length 3315 >>
+stream
+BT /F2 10 Tf 0.05 0.32 0.34 rg 1 0 0 1 48 786 Tm (AI255TBD  /  EDGE AI                                     TEAM 14  /  COURSE PROJECT) Tj ET
+0.78 0.83 0.84 RG 0.6 w 48 773 m 546 773 l S
+BT /F2 23 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 731 Tm (The Complete Smart Doorbell) Tj ET
+0.78 0.83 0.84 RG 0.6 w 48 56 m 546 56 l S
+BT /F1 9 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 39 Tm (The Complete Smart Doorbell   |   Srijan Kumar G S   |   December 2026) Tj ET
+BT /F1 9 Tf 0.10 0.16 0.21 rg 1 0 0 1 521 39 Tm (1) Tj ET
+BT /F1 11 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 697 Tm (Srijan Kumar G S   |   Team 14   |   Submission: 19 December 2026) Tj ET
+BT /F2 14 Tf 0.02 0.33 0.33 rg 1 0 0 1 48 668 Tm (Objective) Tj ET
+BT /F1 11 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 645 Tm (Run word and gesture recognition together on one ESP32-S3, turn detections into visitor) Tj ET
+BT /F1 11 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 629 Tm (actions, and return a local owner reply with a battery-life estimate. The test input is a) Tj ET
+BT /F1 11 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 613 Tm (continuous simulated day. A command heard before a visitor wakes the device should have no) Tj ET
+BT /F1 11 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 597 Tm (effect.) Tj ET
+BT /F2 14 Tf 0.02 0.33 0.33 rg 1 0 0 1 48 568 Tm (System under test) Tj ET
+0.89 0.94 0.94 rg 46 539 500 19 re f
+BT /F2 9 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 545 Tm (Location) Tj ET
+BT /F2 9 Tf 0.10 0.16 0.21 rg 1 0 0 1 183 545 Tm (Input) Tj ET
+BT /F2 9 Tf 0.10 0.16 0.21 rg 1 0 0 1 375 545 Tm (Output) Tj ET
+BT /F1 9 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 522 Tm (Laptop scene player) Tj ET
+BT /F1 9 Tf 0.10 0.16 0.21 rg 1 0 0 1 183 522 Tm (Team-specific audio and motion) Tj ET
+BT /F1 9 Tf 0.10 0.16 0.21 rg 1 0 0 1 375 522 Tm (Time-ordered USB frames) Tj ET
+BT /F1 9 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 499 Tm (ESP32-S3, 240 MHz) Tj ET
+BT /F1 9 Tf 0.10 0.16 0.21 rg 1 0 0 1 183 499 Tm (16 kHz audio and 50 Hz motion) Tj ET
+BT /F1 9 Tf 0.10 0.16 0.21 rg 1 0 0 1 375 499 Tm (Detections and actions) Tj ET
+BT /F1 9 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 476 Tm (Laptop hub + battery API) Tj ET
+BT /F1 9 Tf 0.10 0.16 0.21 rg 1 0 0 1 183 476 Tm (Action and visitor count) Tj ET
+BT /F1 9 Tf 0.10 0.16 0.21 rg 1 0 0 1 375 476 Tm (Reply and predicted days left) Tj ET
+BT /F2 14 Tf 0.02 0.33 0.33 rg 1 0 0 1 48 444 Tm (Outcome) Tj ET
+BT /F1 11 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 421 Tm (All four 300-second hardware runs passed frame and sample integrity checks. Moving both) Tj ET
+BT /F1 11 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 405 Tm (int8 models to SRAM and using ESP-NN SIMD reduced warm inference latency by over sixfold) Tj ET
+BT /F1 11 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 389 Tm (relative to flash and C. The hub returned one reply for every board action in all four) Tj ET
+BT /F1 11 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 373 Tm (runs.) Tj ET
+BT /F1 11 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 348 Tm (Requiring three agreeing gesture predictions eliminated both false wakes on Day 1. On) Tj ET
+BT /F1 11 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 332 Tm (unseen Day 2 it reduced false wakes from five to one, while visitor recall fell from 16/19) Tj ET
+BT /F1 11 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 316 Tm (to 14/19. That tradeoff matters for an owner who wants fewer interruptions and for a) Tj ET
+BT /F1 11 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 300 Tm (visitor who needs assistance.) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 8 0 R >>
+endobj
+8 0 obj
+<< /Length 3642 >>
+stream
+BT /F2 10 Tf 0.05 0.32 0.34 rg 1 0 0 1 48 786 Tm (AI255TBD  /  EDGE AI                                     TEAM 14  /  COURSE PROJECT) Tj ET
+0.78 0.83 0.84 RG 0.6 w 48 773 m 546 773 l S
+BT /F2 23 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 731 Tm (From samples to owner replies) Tj ET
+0.78 0.83 0.84 RG 0.6 w 48 56 m 546 56 l S
+BT /F1 9 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 39 Tm (The Complete Smart Doorbell   |   Srijan Kumar G S   |   December 2026) Tj ET
+BT /F1 9 Tf 0.10 0.16 0.21 rg 1 0 0 1 521 39 Tm (2) Tj ET
+BT /F2 14 Tf 0.02 0.33 0.33 rg 1 0 0 1 48 693 Tm (Signal processing and inference) Tj ET
+BT /F1 11 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 670 Tm (Every 20 ms of stream time the laptop supplies 320 signed 16-bit sound samples and one six-) Tj ET
+BT /F1 11 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 654 Tm (axis motion sample. On the board, a 480-sample Hann window, 512-point FFT, 40 mel bands and) Tj ET
+BT /F1 11 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 638 Tm (a cosine transform yield 13 MFCCs. The word model uses 49 consecutive feature frames. The) Tj ET
+BT /F1 11 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 622 Tm (gesture model uses 100 six-axis samples. Both advance by 10 ticks per inference after warm-) Tj ET
+BT /F1 11 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 606 Tm (up.) Tj ET
+BT /F2 14 Tf 0.02 0.33 0.33 rg 1 0 0 1 48 577 Tm (Decision rules) Tj ET
+0.89 0.94 0.94 rg 46 548 500 19 re f
+BT /F2 9.5 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 554 Tm (Detection) Tj ET
+BT /F2 9.5 Tf 0.10 0.16 0.21 rg 1 0 0 1 226 554 Tm (Board or hub response) Tj ET
+BT /F1 9.5 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 531 Tm (Wave or knock) Tj ET
+BT /F1 9.5 Tf 0.10 0.16 0.21 rg 1 0 0 1 226 531 Tm (Register visitor and open a six-second command window.) Tj ET
+BT /F1 9.5 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 508 Tm (Go / on / stop or off) Tj ET
+BT /F1 9.5 Tf 0.10 0.16 0.21 rg 1 0 0 1 226 508 Tm (Ring / take a message / cancel, while awake.) Tj ET
+BT /F1 9.5 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 485 Tm (Circle / shake) Tj ET
+BT /F1 9.5 Tf 0.10 0.16 0.21 rg 1 0 0 1 226 485 Tm (Take a message / issue an urgent alert, while awake.) Tj ET
+BT /F1 9.5 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 462 Tm (Tilt) Tj ET
+BT /F1 9.5 Tf 0.10 0.16 0.21 rg 1 0 0 1 226 462 Tm (Toggle the do-not-disturb state at the hub.) Tj ET
+BT /F1 9.5 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 439 Tm (Ring or message during DND) Tj ET
+BT /F1 9.5 Tf 0.10 0.16 0.21 rg 1 0 0 1 226 439 Tm (Log and hold the notification. Urgent alerts pass through.) Tj ET
+BT /F1 11 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 411 Tm (The board consumes one accepted visitor command per wake. Silence, unknown speech and idle) Tj ET
+BT /F1 11 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 395 Tm (motion are filtered. A confidence threshold of 0.80, a one-second word cooldown and a two-) Tj ET
+BT /F1 11 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 379 Tm (second gesture cooldown suppress low-confidence or duplicate events.) Tj ET
+BT /F2 14 Tf 0.02 0.33 0.33 rg 1 0 0 1 48 350 Tm (Battery and owner response) Tj ET
+BT /F1 11 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 327 Tm (The local hub counts visitor actions and passes the running count as rings_per_day to the) Tj ET
+BT /F1 11 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 311 Tm (Assignment 1 FastAPI service. The other inputs are battery voltage, temperature, signal) Tj ET
+BT /F1 11 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 295 Tm (strength and age. The five-input network has two 32-unit hidden layers and predicts days) Tj ET
+BT /F1 11 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 279 Tm (remaining. Replies are generated locally from templates. A standalone test reading at 3.7) Tj ET
+BT /F1 11 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 263 Tm (V, 28 C, 12 rings/day, -60 dBm and eight months returned 66.18 days.) Tj ET
+endstream
+endobj
+9 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 10 0 R >>
+endobj
+10 0 obj
+<< /Length 4817 >>
+stream
+BT /F2 10 Tf 0.05 0.32 0.34 rg 1 0 0 1 48 786 Tm (AI255TBD  /  EDGE AI                                     TEAM 14  /  COURSE PROJECT) Tj ET
+0.78 0.83 0.84 RG 0.6 w 48 773 m 546 773 l S
+BT /F2 23 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 731 Tm (Quantisation and deployment) Tj ET
+0.78 0.83 0.84 RG 0.6 w 48 56 m 546 56 l S
+BT /F1 9 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 39 Tm (The Complete Smart Doorbell   |   Srijan Kumar G S   |   December 2026) Tj ET
+BT /F1 9 Tf 0.10 0.16 0.21 rg 1 0 0 1 521 39 Tm (3) Tj ET
+BT /F2 14 Tf 0.02 0.33 0.33 rg 1 0 0 1 48 693 Tm (Model selection) Tj ET
+BT /F1 11 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 670 Tm (The Assignment 3/4 quantiser supplied tensor quantisation, calibration, integer forward) Tj ET
+BT /F1 11 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 654 Tm (propagation and fake quantisation. The five notebook checks passed, including 98% agreement) Tj ET
+BT /F1 11 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 638 Tm (on its small 8-bit test. Quantisation-aware training \(QAT\) simulated rounding during) Tj ET
+BT /F1 11 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 622 Tm (training. The exported network uses int8 weights and activations with int32 biases.) Tj ET
+0.89 0.94 0.94 rg 46 591 500 19 re f
+BT /F2 10 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 597 Tm (Model) Tj ET
+BT /F2 10 Tf 0.10 0.16 0.21 rg 1 0 0 1 160 597 Tm (Layer widths) Tj ET
+BT /F2 10 Tf 0.10 0.16 0.21 rg 1 0 0 1 310 597 Tm (Float held-out) Tj ET
+BT /F2 10 Tf 0.10 0.16 0.21 rg 1 0 0 1 430 597 Tm (QAT8 held-out) Tj ET
+BT /F1 10 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 574 Tm (Word) Tj ET
+BT /F1 10 Tf 0.10 0.16 0.21 rg 1 0 0 1 160 574 Tm (637 / 64 / 32 / 6) Tj ET
+BT /F1 10 Tf 0.10 0.16 0.21 rg 1 0 0 1 310 574 Tm (65/72 \(90.3%\)) Tj ET
+BT /F1 10 Tf 0.10 0.16 0.21 rg 1 0 0 1 430 574 Tm (66/72 \(91.7%\)) Tj ET
+BT /F1 10 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 551 Tm (Gesture) Tj ET
+BT /F1 10 Tf 0.10 0.16 0.21 rg 1 0 0 1 160 551 Tm (600 / 64 / 32 / 6) Tj ET
+BT /F1 10 Tf 0.10 0.16 0.21 rg 1 0 0 1 310 551 Tm (112/120 \(93.3%\)) Tj ET
+BT /F1 10 Tf 0.10 0.16 0.21 rg 1 0 0 1 430 551 Tm (113/120 \(94.2%\)) Tj ET
+BT /F1 11 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 523 Tm (Eight-bit QAT preserved held-out accuracy and supported the board SIMD kernel. The six word) Tj ET
+BT /F1 11 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 507 Tm (classes include unknown and silence. The six gesture classes include idle. In the kit a) Tj ET
+BT /F1 11 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 491 Tm (two-bit weight still occupies a byte; packing four weights per byte would need unpacking or) Tj ET
+BT /F1 11 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 475 Tm (a dedicated kernel, plus separate storage for biases and scales.) Tj ET
+BT /F2 14 Tf 0.02 0.33 0.33 rg 1 0 0 1 48 446 Tm (Placement benchmark: warm / cold microseconds) Tj ET
+0.89 0.94 0.94 rg 46 417 500 19 re f
+BT /F2 9.5 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 423 Tm (Weights) Tj ET
+BT /F2 9.5 Tf 0.10 0.16 0.21 rg 1 0 0 1 195 423 Tm (Kernel) Tj ET
+BT /F2 9.5 Tf 0.10 0.16 0.21 rg 1 0 0 1 310 423 Tm (Word) Tj ET
+BT /F2 9.5 Tf 0.10 0.16 0.21 rg 1 0 0 1 439 423 Tm (Gesture) Tj ET
+BT /F1 9.5 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 400 Tm (Flash) Tj ET
+BT /F1 9.5 Tf 0.10 0.16 0.21 rg 1 0 0 1 195 400 Tm (C) Tj ET
+BT /F1 9.5 Tf 0.10 0.16 0.21 rg 1 0 0 1 310 400 Tm (4313.5 / 4320.4) Tj ET
+BT /F1 9.5 Tf 0.10 0.16 0.21 rg 1 0 0 1 439 400 Tm (4058.6 / 4062.2) Tj ET
+BT /F1 9.5 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 377 Tm (Flash) Tj ET
+BT /F1 9.5 Tf 0.10 0.16 0.21 rg 1 0 0 1 195 377 Tm (SIMD) Tj ET
+BT /F1 9.5 Tf 0.10 0.16 0.21 rg 1 0 0 1 310 377 Tm (2227.0 / 2233.2) Tj ET
+BT /F1 9.5 Tf 0.10 0.16 0.21 rg 1 0 0 1 439 377 Tm (2084.3 / 2098.3) Tj ET
+BT /F1 9.5 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 354 Tm (PSRAM) Tj ET
+BT /F1 9.5 Tf 0.10 0.16 0.21 rg 1 0 0 1 195 354 Tm (SIMD) Tj ET
+BT /F1 9.5 Tf 0.10 0.16 0.21 rg 1 0 0 1 310 354 Tm (1356.8 / 1364.5) Tj ET
+BT /F1 9.5 Tf 0.10 0.16 0.21 rg 1 0 0 1 439 354 Tm (1250.1 / 1259.8) Tj ET
+BT /F1 9.5 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 331 Tm (SRAM) Tj ET
+BT /F1 9.5 Tf 0.10 0.16 0.21 rg 1 0 0 1 195 331 Tm (ANSI) Tj ET
+BT /F1 9.5 Tf 0.10 0.16 0.21 rg 1 0 0 1 310 331 Tm (2379.9 / 2388.3) Tj ET
+BT /F1 9.5 Tf 0.10 0.16 0.21 rg 1 0 0 1 439 331 Tm (2224.8 / 2230.7) Tj ET
+BT /F1 9.5 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 308 Tm (SRAM) Tj ET
+BT /F1 9.5 Tf 0.10 0.16 0.21 rg 1 0 0 1 195 308 Tm (SIMD) Tj ET
+BT /F1 9.5 Tf 0.10 0.16 0.21 rg 1 0 0 1 310 308 Tm (687.8 / 696.1) Tj ET
+BT /F1 9.5 Tf 0.10 0.16 0.21 rg 1 0 0 1 439 308 Tm (618.4 / 624.3) Tj ET
+BT /F1 11 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 280 Tm (The warm speedups for SRAM + SIMD over flash + C were 6.27x for words and 6.56x for) Tj ET
+BT /F1 11 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 264 Tm (gestures. Both models were placed and verified on the same serial connection as playback.) Tj ET
+BT /F1 11 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 248 Tm (The five-second placement check reported 240,096 B free SRAM with both loaded.) Tj ET
+endstream
+endobj
+11 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 12 0 R >>
+endobj
+12 0 obj
+<< /Length 5368 >>
+stream
+BT /F2 10 Tf 0.05 0.32 0.34 rg 1 0 0 1 48 786 Tm (AI255TBD  /  EDGE AI                                     TEAM 14  /  COURSE PROJECT) Tj ET
+0.78 0.83 0.84 RG 0.6 w 48 773 m 546 773 l S
+BT /F2 23 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 731 Tm (Runtime cost on the ESP32-S3) Tj ET
+0.78 0.83 0.84 RG 0.6 w 48 56 m 546 56 l S
+BT /F1 9 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 39 Tm (The Complete Smart Doorbell   |   Srijan Kumar G S   |   December 2026) Tj ET
+BT /F1 9 Tf 0.10 0.16 0.21 rg 1 0 0 1 521 39 Tm (4) Tj ET
+BT /F1 11 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 697 Tm (Final Day 2 run. Mean times and percentages below use the board timers; rates and CPU) Tj ET
+BT /F1 11 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 681 Tm (shares use 300 seconds of stream time. The timing of serial framing and buffers is the) Tj ET
+BT /F1 11 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 665 Tm (residual after subtracting explicitly timed stages.) Tj ET
+0.89 0.94 0.94 rg 46 634 500 19 re f
+BT /F2 10 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 640 Tm (Stage) Tj ET
+BT /F2 10 Tf 0.10 0.16 0.21 rg 1 0 0 1 222 640 Tm (Calls/s) Tj ET
+BT /F2 10 Tf 0.10 0.16 0.21 rg 1 0 0 1 297 640 Tm (Mean us/call) Tj ET
+BT /F2 10 Tf 0.10 0.16 0.21 rg 1 0 0 1 400 640 Tm (Total ms) Tj ET
+BT /F2 10 Tf 0.10 0.16 0.21 rg 1 0 0 1 485 640 Tm (Share) Tj ET
+BT /F1 10 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 617 Tm (MFCC features) Tj ET
+BT /F1 10 Tf 0.10 0.16 0.21 rg 1 0 0 1 222 617 Tm (50.00) Tj ET
+BT /F1 10 Tf 0.10 0.16 0.21 rg 1 0 0 1 297 617 Tm (1775.90) Tj ET
+BT /F1 10 Tf 0.10 0.16 0.21 rg 1 0 0 1 400 617 Tm (26,636.7) Tj ET
+BT /F1 10 Tf 0.10 0.16 0.21 rg 1 0 0 1 485 617 Tm (8.879%) Tj ET
+BT /F1 10 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 594 Tm (Word inference) Tj ET
+BT /F1 10 Tf 0.10 0.16 0.21 rg 1 0 0 1 222 594 Tm (4.99) Tj ET
+BT /F1 10 Tf 0.10 0.16 0.21 rg 1 0 0 1 297 594 Tm (697.29) Tj ET
+BT /F1 10 Tf 0.10 0.16 0.21 rg 1 0 0 1 400 594 Tm (1,043.1) Tj ET
+BT /F1 10 Tf 0.10 0.16 0.21 rg 1 0 0 1 485 594 Tm (0.348%) Tj ET
+BT /F1 10 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 571 Tm (Gesture inference) Tj ET
+BT /F1 10 Tf 0.10 0.16 0.21 rg 1 0 0 1 222 571 Tm (4.97) Tj ET
+BT /F1 10 Tf 0.10 0.16 0.21 rg 1 0 0 1 297 571 Tm (637.98) Tj ET
+BT /F1 10 Tf 0.10 0.16 0.21 rg 1 0 0 1 400 571 Tm (951.2) Tj ET
+BT /F1 10 Tf 0.10 0.16 0.21 rg 1 0 0 1 485 571 Tm (0.317%) Tj ET
+BT /F1 10 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 548 Tm (Detection + rules) Tj ET
+BT /F1 10 Tf 0.10 0.16 0.21 rg 1 0 0 1 222 548 Tm (9.96) Tj ET
+BT /F1 10 Tf 0.10 0.16 0.21 rg 1 0 0 1 297 548 Tm (1.38) Tj ET
+BT /F1 10 Tf 0.10 0.16 0.21 rg 1 0 0 1 400 548 Tm (4.1) Tj ET
+BT /F1 10 Tf 0.10 0.16 0.21 rg 1 0 0 1 485 548 Tm (0.001%) Tj ET
+BT /F1 10 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 525 Tm (Send events/actions) Tj ET
+BT /F1 10 Tf 0.10 0.16 0.21 rg 1 0 0 1 222 525 Tm (0.23) Tj ET
+BT /F1 10 Tf 0.10 0.16 0.21 rg 1 0 0 1 297 525 Tm (30.90) Tj ET
+BT /F1 10 Tf 0.10 0.16 0.21 rg 1 0 0 1 400 525 Tm (2.1) Tj ET
+BT /F1 10 Tf 0.10 0.16 0.21 rg 1 0 0 1 485 525 Tm (0.001%) Tj ET
+BT /F1 10 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 502 Tm (Framing / CRC / buffers) Tj ET
+BT /F1 10 Tf 0.10 0.16 0.21 rg 1 0 0 1 222 502 Tm (unlogged) Tj ET
+BT /F1 10 Tf 0.10 0.16 0.21 rg 1 0 0 1 297 502 Tm (unlogged) Tj ET
+BT /F1 10 Tf 0.10 0.16 0.21 rg 1 0 0 1 400 502 Tm (35,029.5) Tj ET
+BT /F1 10 Tf 0.10 0.16 0.21 rg 1 0 0 1 485 502 Tm (11.68%) Tj ET
+BT /F1 10 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 479 Tm (Total busy) Tj ET
+BT /F1 10 Tf 0.10 0.16 0.21 rg 1 0 0 1 222 479 Tm () Tj ET
+BT /F1 10 Tf 0.10 0.16 0.21 rg 1 0 0 1 297 479 Tm () Tj ET
+BT /F1 10 Tf 0.10 0.16 0.21 rg 1 0 0 1 400 479 Tm (63,666.8) Tj ET
+BT /F1 10 Tf 0.10 0.16 0.21 rg 1 0 0 1 485 479 Tm (21.22%) Tj ET
+BT /F2 14 Tf 0.02 0.33 0.33 rg 1 0 0 1 48 447 Tm (Memory accounting) Tj ET
+BT /F1 11 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 424 Tm (SRAM holds 43,416 B of word weights/biases and 41,048 B of gesture weights/biases.) Tj ET
+BT /F1 11 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 408 Tm (Placement reserves an additional 96 B per model for alignment. Float input windows occupy) Tj ET
+BT /F1 11 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 392 Tm (2,548 B and 2,400 B. Both models reuse two 1,024-byte int8 activation buffers.) Tj ET
+BT /F1 11 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 376 Tm (Normalisation arrays use 104 B and 48 B; each model has two 4-byte requantisation factors) Tj ET
+BT /F1 11 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 360 Tm (plus input and output scales.) Tj ET
+BT /F1 11 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 335 Tm (The MFCC pipeline allocates 52,452 B of float arrays, plus 1,920 B for the incoming audio) Tj ET
+BT /F1 11 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 319 Tm (window. The serial parser reserves 2,061 B for one frame. The run reported 239,832 B free) Tj ET
+BT /F1 11 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 303 Tm (SRAM at INFO before streaming. Detector state, stack, driver queues and Python process) Tj ET
+BT /F1 11 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 287 Tm (memory were not profiled independently.) Tj ET
+BT /F1 11 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 262 Tm (On the laptop the A1 model contains 1,281 float parameters \(5,124 B\). Battery calls) Tj ET
+BT /F1 11 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 246 Tm (averaged 15.58 ms over 27 decisions; template construction averaged below 0.01 ms at the) Tj ET
+BT /F1 11 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 230 Tm (recorded timer precision. The full board-decision-to-reply path averaged 31.2 ms, including) Tj ET
+BT /F1 11 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 214 Tm (USB, HTTP and queueing.) Tj ET
+endstream
+endobj
+13 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 14 0 R >>
+endobj
+14 0 obj
+<< /Length 3590 >>
+stream
+BT /F2 10 Tf 0.05 0.32 0.34 rg 1 0 0 1 48 786 Tm (AI255TBD  /  EDGE AI                                     TEAM 14  /  COURSE PROJECT) Tj ET
+0.78 0.83 0.84 RG 0.6 w 48 773 m 546 773 l S
+BT /F2 23 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 731 Tm (Bytes, energy and battery life) Tj ET
+0.78 0.83 0.84 RG 0.6 w 48 56 m 546 56 l S
+BT /F1 9 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 39 Tm (The Complete Smart Doorbell   |   Srijan Kumar G S   |   December 2026) Tj ET
+BT /F1 9 Tf 0.10 0.16 0.21 rg 1 0 0 1 521 39 Tm (5) Tj ET
+BT /F2 14 Tf 0.02 0.33 0.33 rg 1 0 0 1 48 693 Tm (Link traffic) Tj ET
+BT /F1 11 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 670 Tm (The final Day 2 input contained 4,800,000 sound samples and 15,000 motion samples. Raw) Tj ET
+BT /F1 11 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 654 Tm (audio alone was 9,600,000 B. Audio frames, motion frames and the end frame totalled) Tj ET
+BT /F1 11 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 638 Tm (10,170,013 B into the board. The board recorded 1,674 B of event and action frames out) Tj ET
+BT /F1 11 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 622 Tm (before its end summary, about 0.0174% of the raw audio size. A real deployment can reveal a) Tj ET
+BT /F1 11 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 606 Tm (visit without uploading its audio.) Tj ET
+BT /F2 14 Tf 0.02 0.33 0.33 rg 1 0 0 1 48 577 Tm (Energy estimate) Tj ET
+BT /F1 11 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 554 Tm (Espressif ESP32-S3 Series Datasheet v2.0, Table 5-8, lists typical current at 240 MHz with) Tj ET
+BT /F1 11 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 538 Tm (radios gated. Using the all-peripheral-clocks-enabled column, idle WAITI is 47.6 mA and one) Tj ET
+BT /F1 11 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 522 Tm (core running 32-bit accesses is 65.9 mA. At an assumed 3.3 V these give 0.15708 W idle and) Tj ET
+BT /F1 11 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 506 Tm (0.21747 W active. This one-core proxy approximates a mixed workload that also executes SIMD) Tj ET
+BT /F1 11 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 490 Tm (instructions.) Tj ET
+BT /F1 11 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 465 Tm (For 300 s of nominal playback, idle contributes 47.12 J. The 63.67 s of measured busy time) Tj ET
+BT /F1 11 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 449 Tm (adds 3.84 J, giving 50.97 J. Extra energy by stage is computed as busy seconds times) Tj ET
+BT /F1 11 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 433 Tm (0.06039 W: MFCC 1.61 J, word 0.063 J, gesture 0.057 J, detection and sending together below) Tj ET
+BT /F1 11 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 417 Tm (0.001 J, and remaining framing/buffering 2.12 J.) Tj ET
+BT /F1 11 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 392 Tm (The board clock actually spanned 373.80 s because pacing fell behind. Using that elapsed) Tj ET
+BT /F1 11 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 376 Tm (time for idle gives 62.56 J for the observed run. Neither figure measures USB adapter,) Tj ET
+BT /F1 11 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 360 Tm (regulator, external memory or laptop energy. No sleep interval was assumed.) Tj ET
+BT /F2 14 Tf 0.02 0.33 0.33 rg 1 0 0 1 48 331 Tm (What the battery prediction can explain) Tj ET
+BT /F1 11 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 308 Tm (A false wake increments the visitor count, so the A1 predictor can respond to that error.) Tj ET
+BT /F1 11 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 292 Tm (Changing the inference kernel while preserving the visitor count can change real energy use) Tj ET
+BT /F1 11 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 276 Tm (without changing the A1 inputs. A battery estimate in days and an estimate of joules for) Tj ET
+BT /F1 11 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 260 Tm (one simulated scene answer different questions.) Tj ET
+endstream
+endobj
+15 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 16 0 R >>
+endobj
+16 0 obj
+<< /Length 5670 >>
+stream
+BT /F2 10 Tf 0.05 0.32 0.34 rg 1 0 0 1 48 786 Tm (AI255TBD  /  EDGE AI                                     TEAM 14  /  COURSE PROJECT) Tj ET
+0.78 0.83 0.84 RG 0.6 w 48 773 m 546 773 l S
+BT /F2 23 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 731 Tm (Two-day evaluation) Tj ET
+0.78 0.83 0.84 RG 0.6 w 48 56 m 546 56 l S
+BT /F1 9 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 39 Tm (The Complete Smart Doorbell   |   Srijan Kumar G S   |   December 2026) Tj ET
+BT /F1 9 Tf 0.10 0.16 0.21 rg 1 0 0 1 521 39 Tm (6) Tj ET
+BT /F1 11 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 697 Tm (Day 1 was used for selection. Before generating Day 2, the baseline was fixed at) Tj ET
+BT /F1 11 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 681 Tm (gest_need=2 and the final at gest_need=3. All four runs used identical team models,) Tj ET
+BT /F1 11 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 665 Tm (confidence thresholds, SRAM placement and SIMD kernels. The scorer pairs each true label) Tj ET
+BT /F1 11 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 649 Tm (with one detection in a window from 0.5 s early to 2.5 s late.) Tj ET
+0.89 0.94 0.94 rg 46 618 500 19 re f
+BT /F2 9 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 624 Tm (Run) Tj ET
+BT /F2 9 Tf 0.10 0.16 0.21 rg 1 0 0 1 152 624 Tm (Word P / R) Tj ET
+BT /F2 9 Tf 0.10 0.16 0.21 rg 1 0 0 1 257 624 Tm (Gesture P / R) Tj ET
+BT /F2 9 Tf 0.10 0.16 0.21 rg 1 0 0 1 366 624 Tm (Action P / R) Tj ET
+BT /F2 9 Tf 0.10 0.16 0.21 rg 1 0 0 1 478 624 Tm (Matched) Tj ET
+BT /F1 9 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 601 Tm (Day 1 baseline) Tj ET
+BT /F1 9 Tf 0.10 0.16 0.21 rg 1 0 0 1 152 601 Tm (0.875 / 1.000) Tj ET
+BT /F1 9 Tf 0.10 0.16 0.21 rg 1 0 0 1 257 601 Tm (0.767 / 0.920) Tj ET
+BT /F1 9 Tf 0.10 0.16 0.21 rg 1 0 0 1 366 601 Tm (0.897 / 0.921) Tj ET
+BT /F1 9 Tf 0.10 0.16 0.21 rg 1 0 0 1 478 601 Tm (35/38) Tj ET
+BT /F1 9 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 578 Tm (Day 1 final) Tj ET
+BT /F1 9 Tf 0.10 0.16 0.21 rg 1 0 0 1 152 578 Tm (0.875 / 1.000) Tj ET
+BT /F1 9 Tf 0.10 0.16 0.21 rg 1 0 0 1 257 578 Tm (0.923 / 0.960) Tj ET
+BT /F1 9 Tf 0.10 0.16 0.21 rg 1 0 0 1 366 578 Tm (0.974 / 0.974) Tj ET
+BT /F1 9 Tf 0.10 0.16 0.21 rg 1 0 0 1 478 578 Tm (37/38) Tj ET
+BT /F1 9 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 555 Tm (Day 2 baseline) Tj ET
+BT /F1 9 Tf 0.10 0.16 0.21 rg 1 0 0 1 152 555 Tm (0.533 / 0.800) Tj ET
+BT /F1 9 Tf 0.10 0.16 0.21 rg 1 0 0 1 257 555 Tm (0.758 / 0.833) Tj ET
+BT /F1 9 Tf 0.10 0.16 0.21 rg 1 0 0 1 366 555 Tm (0.794 / 0.730) Tj ET
+BT /F1 9 Tf 0.10 0.16 0.21 rg 1 0 0 1 478 555 Tm (27/37) Tj ET
+BT /F1 9 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 532 Tm (Day 2 final) Tj ET
+BT /F1 9 Tf 0.10 0.16 0.21 rg 1 0 0 1 152 532 Tm (0.533 / 0.800) Tj ET
+BT /F1 9 Tf 0.10 0.16 0.21 rg 1 0 0 1 257 532 Tm (0.889 / 0.800) Tj ET
+BT /F1 9 Tf 0.10 0.16 0.21 rg 1 0 0 1 366 532 Tm (0.926 / 0.676) Tj ET
+BT /F1 9 Tf 0.10 0.16 0.21 rg 1 0 0 1 478 532 Tm (25/37) Tj ET
+0.89 0.94 0.94 rg 46 498 500 19 re f
+BT /F2 9.5 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 504 Tm (Run) Tj ET
+BT /F2 9.5 Tf 0.10 0.16 0.21 rg 1 0 0 1 168 504 Tm (False wakes/h) Tj ET
+BT /F2 9.5 Tf 0.10 0.16 0.21 rg 1 0 0 1 271 504 Tm (Action delay) Tj ET
+BT /F2 9.5 Tf 0.10 0.16 0.21 rg 1 0 0 1 380 504 Tm (Hub delay) Tj ET
+BT /F2 9.5 Tf 0.10 0.16 0.21 rg 1 0 0 1 473 504 Tm (Wall time) Tj ET
+BT /F1 9.5 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 481 Tm (Day 1 baseline) Tj ET
+BT /F1 9.5 Tf 0.10 0.16 0.21 rg 1 0 0 1 168 481 Tm (24.0) Tj ET
+BT /F1 9.5 Tf 0.10 0.16 0.21 rg 1 0 0 1 271 481 Tm (0.529 s) Tj ET
+BT /F1 9.5 Tf 0.10 0.16 0.21 rg 1 0 0 1 380 481 Tm (25.6 ms) Tj ET
+BT /F1 9.5 Tf 0.10 0.16 0.21 rg 1 0 0 1 473 481 Tm (390.40 s) Tj ET
+BT /F1 9.5 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 458 Tm (Day 1 final) Tj ET
+BT /F1 9.5 Tf 0.10 0.16 0.21 rg 1 0 0 1 168 458 Tm (0.0) Tj ET
+BT /F1 9.5 Tf 0.10 0.16 0.21 rg 1 0 0 1 271 458 Tm (0.678 s) Tj ET
+BT /F1 9.5 Tf 0.10 0.16 0.21 rg 1 0 0 1 380 458 Tm (30.2 ms) Tj ET
+BT /F1 9.5 Tf 0.10 0.16 0.21 rg 1 0 0 1 473 458 Tm (376.69 s) Tj ET
+BT /F1 9.5 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 435 Tm (Day 2 baseline) Tj ET
+BT /F1 9.5 Tf 0.10 0.16 0.21 rg 1 0 0 1 168 435 Tm (60.0) Tj ET
+BT /F1 9.5 Tf 0.10 0.16 0.21 rg 1 0 0 1 271 435 Tm (0.656 s) Tj ET
+BT /F1 9.5 Tf 0.10 0.16 0.21 rg 1 0 0 1 380 435 Tm (25.6 ms) Tj ET
+BT /F1 9.5 Tf 0.10 0.16 0.21 rg 1 0 0 1 473 435 Tm (380.37 s) Tj ET
+BT /F1 9.5 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 412 Tm (Day 2 final) Tj ET
+BT /F1 9.5 Tf 0.10 0.16 0.21 rg 1 0 0 1 168 412 Tm (12.0) Tj ET
+BT /F1 9.5 Tf 0.10 0.16 0.21 rg 1 0 0 1 271 412 Tm (0.741 s) Tj ET
+BT /F1 9.5 Tf 0.10 0.16 0.21 rg 1 0 0 1 380 412 Tm (31.2 ms) Tj ET
+BT /F1 9.5 Tf 0.10 0.16 0.21 rg 1 0 0 1 473 412 Tm (373.79 s) Tj ET
+BT /F2 14 Tf 0.02 0.33 0.33 rg 1 0 0 1 48 380 Tm (Operating point) Tj ET
+BT /F1 11 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 357 Tm (Day 1 false wakes fell from two to zero and correct actions increased from 35 to 37. On Day) Tj ET
+BT /F1 11 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 341 Tm (2 false wakes fell from five to one, but the system recognised 14/19 real visitors versus) Tj ET
+BT /F1 11 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 325 Tm (16/19 at baseline. Mean action delay increased by 149 ms and 85 ms respectively. A single) Tj ET
+BT /F1 11 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 309 Tm (event changes recall by about 2.6 percentage points in either scene.) Tj ET
+BT /F1 11 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 284 Tm (Held-out clip accuracy measures one labelled example at a time. Stream precision also) Tj ET
+BT /F1 11 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 268 Tm (reflects repeated windows, background activity and wake state. Word precision on Day 2 was) Tj ET
+BT /F1 11 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 252 Tm (0.533 despite 91.7% held-out word accuracy. The Day 2 laptop twin reproduced both hardware) Tj ET
+BT /F1 11 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 236 Tm (action scores.) Tj ET
+endstream
+endobj
+17 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 18 0 R >>
+endobj
+18 0 obj
+<< /Length 3927 >>
+stream
+BT /F2 10 Tf 0.05 0.32 0.34 rg 1 0 0 1 48 786 Tm (AI255TBD  /  EDGE AI                                     TEAM 14  /  COURSE PROJECT) Tj ET
+0.78 0.83 0.84 RG 0.6 w 48 773 m 546 773 l S
+BT /F2 23 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 731 Tm (Errors and responsible use) Tj ET
+0.78 0.83 0.84 RG 0.6 w 48 56 m 546 56 l S
+BT /F1 9 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 39 Tm (The Complete Smart Doorbell   |   Srijan Kumar G S   |   December 2026) Tj ET
+BT /F1 9 Tf 0.10 0.16 0.21 rg 1 0 0 1 521 39 Tm (7) Tj ET
+BT /F2 14 Tf 0.02 0.33 0.33 rg 1 0 0 1 48 693 Tm (Three observed failures on final Day 2) Tj ET
+BT /F1 11 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 670 Tm (31.599 s: the wave was missed. The subsequent shake was detected at 36.400 s, but the) Tj ET
+BT /F1 11 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 654 Tm (sleeping doorbell could not issue the urgent action expected at 34.558 s. A correct command) Tj ET
+BT /F1 11 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 638 Tm (classification cannot recover a missed wake.) Tj ET
+BT /F1 11 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 613 Tm (263.200 s: the board emitted an extra visitor after already registering a wave at 261.200) Tj ET
+BT /F1 11 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 597 Tm (s. The two-second gesture cooldown had elapsed. The extra wake also affected the visitor) Tj ET
+BT /F1 11 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 581 Tm (count supplied to the battery model.) Tj ET
+BT /F1 11 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 556 Tm (275.623 s: the true word was on, which should request a message. The board reported go at) Tj ET
+BT /F1 11 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 540 Tm (275.790 s and rang instead. Both actions were within the awake window; the word label) Tj ET
+BT /F1 11 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 524 Tm (changed the owner-facing decision.) Tj ET
+BT /F2 14 Tf 0.02 0.33 0.33 rg 1 0 0 1 48 495 Tm (Consequences for visitors and owners) Tj ET
+BT /F1 11 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 472 Tm (A missed urgent visit can delay help. A false urgent alert can disturb the owner and erode) Tj ET
+BT /F1 11 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 456 Tm (trust. The final configuration reduced false wakes, but still recognised only four of seven) Tj ET
+BT /F1 11 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 440 Tm (urgent actions on Day 2. An accessible physical ring or assistance control would provide a) Tj ET
+BT /F1 11 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 424 Tm (fallback for a real visitor.) Tj ET
+BT /F1 11 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 399 Tm (Sending event labels instead of raw sound limits voice exposure. The timestamps still) Tj ET
+BT /F1 11 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 383 Tm (reveal when people visited, while the absence of raw recordings makes acoustic errors) Tj ET
+BT /F1 11 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 367 Tm (harder to diagnose. Short local retention and consent for any debugging recordings would) Tj ET
+BT /F1 11 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 351 Tm (reduce exposure.) Tj ET
+BT /F1 11 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 326 Tm (A shake indicates a request for attention. It cannot establish identity, intent or a) Tj ET
+BT /F1 11 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 310 Tm (verified emergency. Local templates restrict replies to the detected action, notification) Tj ET
+BT /F1 11 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 294 Tm (state and battery estimate. After evaluation the held-message wording was corrected and) Tj ET
+BT /F1 11 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 278 Tm (separately tested for ring and message.) Tj ET
+BT /F1 11 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 253 Tm (Synthetic samples cannot establish performance for accents, quiet speakers, children,) Tj ET
+BT /F1 11 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 237 Tm (visitors with limited arm movement or doors with unfamiliar background noise. The sharp) Tj ET
+BT /F1 11 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 221 Tm (fall in Day 2 visitor recall illustrates why an unseen synthetic scene is only a first) Tj ET
+BT /F1 11 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 205 Tm (generalisation test.) Tj ET
+endstream
+endobj
+19 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 20 0 R >>
+endobj
+20 0 obj
+<< /Length 4337 >>
+stream
+BT /F2 10 Tf 0.05 0.32 0.34 rg 1 0 0 1 48 786 Tm (AI255TBD  /  EDGE AI                                     TEAM 14  /  COURSE PROJECT) Tj ET
+0.78 0.83 0.84 RG 0.6 w 48 773 m 546 773 l S
+BT /F2 23 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 731 Tm (Evidence and contributions) Tj ET
+0.78 0.83 0.84 RG 0.6 w 48 56 m 546 56 l S
+BT /F1 9 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 39 Tm (The Complete Smart Doorbell   |   Srijan Kumar G S   |   December 2026) Tj ET
+BT /F1 9 Tf 0.10 0.16 0.21 rg 1 0 0 1 521 39 Tm (8) Tj ET
+BT /F2 14 Tf 0.02 0.33 0.33 rg 1 0 0 1 48 693 Tm (Reproducible evidence) Tj ET
+BT /F1 11 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 670 Tm (Board benchmarks are in board_check.json. The evaluated sketch uses the exported) Tj ET
+BT /F1 11 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 654 Tm (model_word.npz and model_gesture.npz. To replay either frozen configuration, use Team 14,) Tj ET
+BT /F1 11 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 638 Tm (the appropriate day, paced USB, SRAM for both models, SIMD kernels and gest_need equal to 2) Tj ET
+BT /F1 11 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 622 Tm (or 3. The player configures and verifies these on the connection used to stream.) Tj ET
+BT /F2 10 Tf 0.10 0.16 0.21 rg 1 0 0 1 52 597 Tm (Day 1 baseline) Tj ET
+BT /F1 10 Tf 0.10 0.16 0.21 rg 1 0 0 1 171 597 Tm (run_14_baseline.json) Tj ET
+BT /F2 10 Tf 0.10 0.16 0.21 rg 1 0 0 1 52 578 Tm (Day 1 final) Tj ET
+BT /F1 10 Tf 0.10 0.16 0.21 rg 1 0 0 1 171 578 Tm (run_14_gest_need3_retry.json) Tj ET
+BT /F2 10 Tf 0.10 0.16 0.21 rg 1 0 0 1 52 559 Tm (Day 2 baseline) Tj ET
+BT /F1 10 Tf 0.10 0.16 0.21 rg 1 0 0 1 171 559 Tm (run_14_day2_baseline.json) Tj ET
+BT /F2 10 Tf 0.10 0.16 0.21 rg 1 0 0 1 52 540 Tm (Day 2 final) Tj ET
+BT /F1 10 Tf 0.10 0.16 0.21 rg 1 0 0 1 171 540 Tm (run_14_day2_final_retry.json) Tj ET
+BT /F1 11 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 513 Tm (All four files report valid runs, matched sample counts and one hub reply per action.) Tj ET
+BT /F1 11 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 497 Tm (Earlier invalid runs were retained for troubleshooting and excluded from scores. Day 2) Tj ET
+BT /F1 11 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 481 Tm (final used the successful retry. The hub ran locally on port 8000 and called the Assignment) Tj ET
+BT /F1 11 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 465 Tm (1 service on port 8001.) Tj ET
+BT /F2 14 Tf 0.02 0.33 0.33 rg 1 0 0 1 48 436 Tm (Contribution and AI-use record) Tj ET
+BT /F1 11 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 413 Tm (Srijan Kumar G S carried out the final system integration and board evaluation using the) Tj ET
+BT /F1 11 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 397 Tm (semester assignment assets. This attribution applies to the final project integration; the) Tj ET
+BT /F1 11 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 381 Tm (assignment repositories retain the history of the earlier team work.) Tj ET
+BT /F1 11 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 356 Tm (ChatGPT/Codex was used to interpret the brief, plan the missions, troubleshoot USB) Tj ET
+BT /F1 11 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 340 Tm (playback, compare model placement and kernels, inspect the saved run files and draft this) Tj ET
+BT /F1 11 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 324 Tm (report. An initial suggestion edited restricted files; those changes were reverted.) Tj ET
+BT /F1 11 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 308 Tm (Separate serial commands also failed to preserve placement on reconnect. The allowed) Tj ET
+BT /F1 11 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 292 Tm (playback script was extended to configure and verify both models on one connection.) Tj ET
+BT /F2 14 Tf 0.02 0.33 0.33 rg 1 0 0 1 48 263 Tm (Sources) Tj ET
+BT /F1 11 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 240 Tm (Course materials: Edge_AI_Course_Project_Brief.pdf, project_models.ipynb, M2_HANDOFF.md,) Tj ET
+BT /F1 11 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 224 Tm (score_scene.py and Team 14 run JSONs. Model and memory accounting uses the deployed mlp.h,) Tj ET
+BT /F1 11 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 208 Tm (features.h and doorbell_system.ino.) Tj ET
+BT /F1 11 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 183 Tm (Espressif Systems, ESP32-S3 Series Datasheet, v2.0, Table 5-8, Current Consumption in) Tj ET
+BT /F1 11 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 167 Tm (Modem-sleep Mode, p. 66. Manufacturer document:) Tj ET
+BT /F1 11 Tf 0.10 0.16 0.21 rg 1 0 0 1 48 151 Tm (www.espressif.com/sites/default/files/documentation/esp32-s3_datasheet_en.pdf) Tj ET
+endstream
+endobj
+xref
+0 21
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000162 00000 n 
+0000000232 00000 n 
+0000000307 00000 n 
+0000000443 00000 n 
+0000003810 00000 n 
+0000003946 00000 n 
+0000007640 00000 n 
+0000007777 00000 n 
+0000012647 00000 n 
+0000012785 00000 n 
+0000018206 00000 n 
+0000018344 00000 n 
+0000021987 00000 n 
+0000022125 00000 n 
+0000027848 00000 n 
+0000027986 00000 n 
+0000031966 00000 n 
+0000032104 00000 n 
+trailer
+<< /Size 21 /Root 1 0 R >>
+startxref
+36494
+%%EOF
